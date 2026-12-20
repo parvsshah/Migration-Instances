@@ -1,0 +1,4 @@
+server_id,server_name,source_provider,source_instance_type,allocated_vcpu,allocated_memory_gb,operating_system,cpu_p95_percent,memory_p95_percent,measurement_period_days
+srv-001,web-prod-01,Azure,Standard_D4s_v5,4,16,Linux,62,71,30
+srv-002,api-prod-01,On-Prem,VMware-8C-32G,8,32,Windows Server,48,66,30
+srv-003,batch-worker-01,GCP,e2-standard-4,4,16,Ubuntu,82,54,14
